@@ -1,0 +1,9 @@
+{
+  "name": "soundspeedqa",
+  "version": "1.0.0",
+  "description": "Sound Speed QA Cloud Function",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "latest"
+  }
+}
